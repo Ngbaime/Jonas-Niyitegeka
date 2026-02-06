@@ -1,0 +1,271 @@
+---
+title: "Assignment1"
+output: html_document
+---
+#Exercise 1
+#202410714,
+#202410015,
+#202410323
+```{r}
+# Arithmetic operations
+Ngbaime <- 8
+Anderson <- 4
+cat("Numbers:", Ngbaime, "and", Anderson, "\n")
+cat("Add:", Ngbaime + Anderson, "\n")
+cat("Sub:", Ngbaime - Anderson, "\n")
+cat("Mul:", Ngbaime * Anderson, "\n")
+cat("Div:", Ngbaime / Anderson, "\n\n")
+
+Ngbaime <- 15
+Anderson <- -3
+cat("Numbers:", Ngbaime, "and", Anderson, "\n")
+cat("Add:", Ngbaime + Anderson, "\n")
+cat("Sub:", Ngbaime - Anderson, "\n")
+cat("Mul:", Ngbaime * Anderson, "\n")
+cat("Div:", Ngbaime / Anderson, "\n\n")
+
+Ngbaime <- -6
+Anderson <- -2
+cat("Numbers:", Ngbaime, "and", Anderson, "\n")
+cat("Add:", Ngbaime + Anderson, "\n")
+cat("Sub:", Ngbaime - Anderson, "\n")
+cat("Mul:", Ngbaime * Anderson, "\n")
+cat("Div:", Ngbaime / Anderson, "\n\n")
+
+Ngbaime <- 10
+Anderson <- 0
+cat("Numbers:", Ngbaime, "and", Anderson, "\n")
+cat("Add:", Ngbaime + Anderson, "\n")
+cat("Sub:", Ngbaime - Anderson, "\n")
+cat("Mul:", Ngbaime * Anderson, "\n")
+cat("Div:", Ngbaime / Anderson, "\n\n")  # Will show Inf
+
+```
+
+# Modulus, exponentiation, integer division
+```{r}
+# Modulus, exponentiation, integer division
+Ngbaime <- 17
+Anderson <- 5
+cat("Numbers:", Ngbaime, "and", Anderson, "\n")
+cat("Mod:", Ngbaime %% Anderson, "\n")
+cat("Exp:", Ngbaime ^ Anderson, "\n")
+cat("IntDiv:", Ngbaime %/% Anderson, "\n\n")
+
+Ngbaime <- 25
+Anderson <- 4
+cat("Numbers:", Ngbaime, "and", Anderson, "\n")
+cat("Mod:", Ngbaime %% Anderson, "\n")
+cat("Exp:", Ngbaime ^ Anderson, "\n")
+cat("IntDiv:", Ngbaime %/% Anderson, "\n\n")
+
+Ngbaime <- -20
+Anderson <- 3
+cat("Numbers:", Ngbaime, "and", Anderson, "\n")
+cat("Mod:", Ngbaime %% Anderson, "\n")
+cat("Exp:", Ngbaime ^ Anderson, "\n")
+cat("IntDiv:", Ngbaime %/% Anderson, "\n\n")
+
+```
+# Exercise 2: Logical Operators (Compact Version)
+```{r}
+# Comparison operators
+pairs <- list(c(5,7), c(10,10), c(-3,2), c(0,-1))
+  A <- p[1]
+  B <- p[2]
+  cat("A:", A, ", B:", B, "\n")
+  cat("A < B :", A < B, "\n")
+  cat("A <= B:", A <= B, "\n")
+  cat("A > B :", A > B, "\n")
+  cat("A >= B:", A >= B, "\n\n")
+
+# Equality and inequality
+  
+pairs_eq <- list(c(8,8), c(12,9), c("R","r"), c("Data","Data"))
+
+  A <- p[1]
+  B <- p[2]
+  cat("A:", A, ", B:", B, "\n")
+  cat("A == B :", A == B, "\n")
+  cat("A != B :", A != B, "\n\n")
+
+# Negation
+cat("!TRUE :", !TRUE, "\n")
+cat("!FALSE:", !FALSE, "\n")
+cat("!(5>3):", !(5>3), "\n")
+cat("!(4==6):", !(4==6), "\n\n")
+
+# Logical AND and OR
+vec1 <- c(TRUE, FALSE, TRUE)
+vec2 <- c(FALSE, FALSE, TRUE)
+cat("vec1 & vec2:", vec1 & vec2, "\n")
+cat("vec1 | vec2:", vec1 | vec2, "\n")
+
+```
+# Exercise 3: Value Matching
+```{r}
+# Using match() to find positions
+search_items <-list
+  list(value = 4, vec = c(1, 3, 4, 6, 9))
+  list(value = "Age", vec = c("Name", "Gender", "Age", "Score"))
+
+  A <- item$value
+  B <- item$vec
+  pos <- match(A, B)
+  cat("Vector:", B, "\n")
+  cat("Value:", A, "found at position:", pos, "\n\n")
+
+
+# Using %in% to check existence
+check_items<- list
+  list(value = 7, vec = c(2, 4, 6, 8))
+  list(value = "Male", vec = c("Female", "Male", "Child"))
+
+  A <- item$value
+  B <- item$vec
+  exists <- A %in% B
+  cat("Vector:", B, "\n")
+  cat("Does", A, "exist in the vector?:", exists, "\n\n")
+
+
+```
+# Using 
+```{r}
+# Exercise 4: R Object Assignment
+
+var1 <- 15    
+var1
+letterVar <- 5        
+letterNumVar2 <- 10   
+.myDotVar <- 20         
+letterVar
+letterNumVar2
+.myDotVar
+numA <- 100
+
+# Verify that both variables contain identical values
+identical(numA, numB) 
+
+# Optional: display both
+numA
+numB
+
+```
+# 1. Create variables with different data types
+```{r}
+#Exercise 5
+
+# 1. Create variables with different data types
+num <- 12.5               
+int <- 20L            
+comp <- 4 + 7i             
+text <- "Statistics"       
+bool <- TRUE              
+gender <- c("Male", "Female", "Male")  # character vector
+
+# 2. Determine the class of each variable
+class(num)  
+class(int)    
+class(comp)   
+class(text)   
+class(bool)     
+class(gender)   
+
+# 3. Convert real numbers to complex numbers
+z1 <- 3 * 1i
+z2 <- -5 * 1i
+z3 <- 2.5 * 1i
+
+# 4. Compare strings
+"R" == "r"             # FALSE
+"Analysis" == "analysis"  # FALSE
+"Data" == "Data"        # TRUE
+
+
+```
+
+# Step 1: Create a numeric vector 
+```{r}
+#Exercise 6
+# Step 1: Create a numeric vector
+
+numeric_vec <- numeric(10)      
+numeric_vec[1] <- 3.5           
+numeric_vec[10] <- 7.2      
+
+# Print numeric vector
+cat("Numeric Vector:\n")
+print(numeric_vec)
+cat("Class of numeric vector:", class(numeric_vec), "\n\n")
+
+# Step 2: Create an integer vector
+integer_vec <- integer(10)      
+integer_vec[3] <- 4           
+
+# Print integer vector
+cat("Integer Vector:\n")
+print(integer_vec)
+cat("Class of integer vector:", class(integer_vec), "\n\n")
+
+# Step 3: Assign a decimal value to the integer vector
+
+integer_vec[5] <- 2.75
+
+# Print integer vector after decimal assignment
+
+cat("Integer Vector after assigning 2.75:\n")
+print(integer_vec)
+cat("Class of integer vector now:", class(integer_vec), "\n\n")
+
+# Step 4: Compare classes
+
+cat("Class comparison:\n")
+cat("Numeric vector class:", class(numeric_vec), "\n")
+cat("Integer vector class after decimal assignment:", class(integer_vec), "\n")
+
+```
+#Exercise 7: Conversions Between Data Types
+```{r}
+# Step 1: Convert numeric to character
+num_val <- 42
+char_val <- as.character(num_val) 
+
+cat("Numeric value:", num_val, "\n")
+cat("After conversion to character:", char_val, "\n")
+cat("Class:", class(char_val), "\n\n")
+
+# Step 2: Convert character to numeric
+
+char_str <- "3.14"
+num_from_char <- as.numeric(char_str)
+
+cat("Character string:", char_str, "\n")
+cat("After conversion to numeric:", num_from_char, "\n")
+cat("Class:", class(num_from_char), "\n\n")
+
+# Step 3: Convert factor to character
+
+factor_vec <- factor(c("Male", "Female", "Male", "Female"))
+char_from_factor <- as.character(factor_vec)
+
+cat("Factor vector:\n")
+print(factor_vec)
+cat("After conversion to character:\n")
+print(char_from_factor)
+cat("Class:", class(char_from_factor), "\n\n")
+
+# Step 4: Convert character to factor
+
+char_vec <- c("Red", "Blue", "Red", "Green")
+factor_from_char <- as.factor(char_vec) 
+
+cat("Character vector:\n")
+print(char_vec)
+cat("After conversion to factor:\n")
+print(factor_from_char)
+cat("Class:", class(factor_from_char), "\n")
+
+```
+#202410714,
+#202410015,
+#202410323
